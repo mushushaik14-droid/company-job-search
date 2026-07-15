@@ -45,7 +45,7 @@ Software-Jobs-Search/
 ---
 
 
-## 7. Learning Outcomes
+## 6. Learning Outcomes
 
 After completing this project, I learned:
 
